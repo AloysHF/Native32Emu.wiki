@@ -433,13 +433,3 @@ FHUI.smf（主启动器）
 | `.mpg` | ❌ 不支持 | 视频播放未实现，相关指令被跳过 |
 | `.nes` | ❌ 不在范围 | NES 模拟由原机平台模块处理 |
 
-### 核心模块
-
-| 模块 | 文件 | 职责 |
-|------|------|------|
-| `Native32Reader` | `src/core/file_loader.rs` | 解析 .smf/.SSL 文件，提取资源 |
-| `ContentLoader` | `src/core/content_loader.rs` | 处理 SSL 文件间的切换加载 |
-| `SaveManager` | `src/core/save_manager.rs` | 管理 .ssl_sav 存档文件 |
-| `ActionVM` | `src/core/action_vm.rs` | 执行游戏字节码指令 |
-| `AudioEngine` | `src/core/audio_engine.rs` | 音频播放 |
-| `Renderer` | `src/core/renderer.rs` | 图形渲染 |
